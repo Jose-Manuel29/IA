@@ -1,0 +1,89 @@
+{
+  "f_star": 39.58931504450128,
+  "ucs": {
+    "algoritmo": "UCS",
+    "estado": "optimo",
+    "f_star": 39.58931504450128,
+    "ruta": [
+      5,
+      4,
+      3,
+      8,
+      2,
+      7,
+      1,
+      6
+    ],
+    "expandidos": 1025,
+    "generados": 1516,
+    "tiempo": 0.008017300002393313,
+    "motivo": ""
+  },
+  "a_estrella": {
+    "algoritmo": "A*",
+    "estado": "optimo",
+    "f_star": 39.58931504450128,
+    "ruta": [
+      5,
+      4,
+      3,
+      8,
+      2,
+      7,
+      1,
+      6
+    ],
+    "expandidos": 16,
+    "generados": 77,
+    "tiempo": 0.0029433000017888844,
+    "motivo": ""
+  },
+  "parametros_metaheuristicas": {
+    "GWO": {
+      "descripcion": "a = 2(1 - iter/max) de 2 a 0; A = 2a*r1 - a; C = 2*r2; X = (X1+X2+X3)/3 con alfa, beta, delta; limites [0,1]"
+    },
+    "PSO": {
+      "w_max": 0.9,
+      "w_min": 0.4,
+      "c1": 1.5,
+      "c2": 1.5,
+      "v_max": 0.2,
+      "descripcion": "inercia lineal 0.9 -> 0.4; c1=c2=1.5; |v| <= 0.2; limites [0,1]"
+    },
+    "TLBO": {
+      "descripcion": "fase del profesor generacional (TF en {1,2}) seguida de fase del estudiante (companero aleatorio) por generacion; aceptacion voraz"
+    },
+    "GA": {
+      "k_torneo": 3,
+      "p_cruce": 0.9,
+      "p_mut": 0.15,
+      "sigma": 0.1,
+      "n_elite": 1,
+      "descripcion": "torneo k=3; cruce aritmetico (pc=0.9, alfa~U(0,1)); mutacion gaussiana (pm=0.15 por gen, sigma=0.1); elitismo=1"
+    }
+  },
+  "semillas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "poblacion": 30,
+  "max_evaluaciones": 3000
+}
